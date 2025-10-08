@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Halaman Sederhana Saya</title>
+</head>
+<body>
+
+    <h1>Ini Judul Utama</h1>
+    <p>Ini adalah sebuah paragraf teks. Anda bisa menulis <strong>teks tebal</strong> atau <em>teks miring</em> di sini.</p>
+    <a href="https://www.google.com">Kunjungi Google</a>
+    <img src="nama_gambar.jpg" alt="Deskripsi Gambar">
+
+</body>
+</html>
